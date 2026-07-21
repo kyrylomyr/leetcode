@@ -1,0 +1,9 @@
+{
+  "questionId": "1236",
+  "titleSlug": "n-th-tribonacci-number",
+  "lang": "typescript",
+  "originalSnippet": "function tribonacci(n: number): number {\n    \n};",
+  "sampleTestCase": "4",
+  "exampleTestcases": "4\n25",
+  "inputLineCount": 1
+}
