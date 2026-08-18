@@ -1,4 +1,4 @@
-This repository contains solutions to Leetcode problems.
+This repository contains solutions to Leetcode problems and other tasks.
 
 My way of making sure I can still solve a binary tree problem without asking Copilot 😅
 
